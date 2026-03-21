@@ -1,0 +1,83 @@
+.nav {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-4);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  background: rgba(250, 249, 246, 0.7);
+  backdrop-filter: blur(24px);
+}
+
+/* LOGO */
+
+.logo {
+  font-family: "Noto Serif", serif;
+  font-size: 1.3rem;
+  letter-spacing: -0.02em;
+  color: var(--color-primary);
+}
+
+/* LINKS */
+
+.links {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.links a {
+  text-decoration: none;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.95rem;
+  color: var(--on-surface-variant);
+  position: relative;
+}
+
+/* HOVER LINK (línea elegante) */
+
+.links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 1px;
+  background: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+/* CTA */
+
+.cta {
+  text-decoration: none;
+  font-family: "Manrope", sans-serif;
+  font-weight: 600;
+
+  padding: 10px 18px;
+  border-radius: 999px;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-primary-container)
+  );
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(63, 102, 92, 0.2);
+}

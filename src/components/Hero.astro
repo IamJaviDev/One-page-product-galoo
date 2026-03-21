@@ -1,0 +1,35 @@
+---
+import styles from "./Hero.module.css";
+
+const whatsappLink =
+  "https://wa.me/346XXXXXXXX?text=Hi! I'm interested in your 3D planter";
+---
+
+<section class={styles.hero}>
+  <div class={styles.content}>
+    <div class={styles.left}>
+      <h1 class={styles.title}>
+        La luz que transforma.<br />
+        <span class={styles.accent}>Diseño</span> que respira.
+      </h1>
+
+      <p class={styles.description}>
+        No es una maceta. Es una pieza de diseño creada en 3D que aporta
+        carácter, luz y estilo a cualquier ambiente. Una forma elegante de
+        integrar naturaleza y estética en tu espacio.
+      </p>
+
+      <div class={styles.actions}>
+        <a href={whatsappLink} target="_blank" class={styles.primaryBtn}>
+          Pídela por WhatssApp
+        </a>
+
+        <button class={styles.secondaryBtn}> ▶ Ver cómo se fabrica </button>
+      </div>
+    </div>
+
+    <div class={styles.right}>
+      <img src="/images/1000x1200.jpg" alt="3D light planter" />
+    </div>
+  </div>
+</section>

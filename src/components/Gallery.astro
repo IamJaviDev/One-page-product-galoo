@@ -1,0 +1,37 @@
+---
+import styles from "./Gallery.module.css";
+---
+
+<section class={styles.gallery}>
+  <div class={styles.container}>
+    <div class={styles.header}>
+      <div>
+        <h2>Diseñado para espacios que inspiran</h2>
+        <p>
+          Disponible en diferentes texturas y acabados naturales para adaptarse
+          a cualquier espacio.
+        </p>
+      </div>
+
+      <a href="#" class={styles.link}>Ver galería →</a>
+    </div>
+
+    <div class={styles.slider}>
+      <div class={styles.card}>
+        <img src="/images/900x1200.jpg" alt="Acabado maceta 1" />
+      </div>
+
+      <div class={styles.card}>
+        <img src="/images/900x1200.jpg" alt="Maceta minimalista" />
+      </div>
+
+      <div class={styles.card}>
+        <img src="/images/900x1200.jpg" alt="Maceta con planta" />
+      </div>
+
+      <div class={styles.card}>
+        <img src="/images/900x1200.jpg" alt="Diseño moderno maceta" />
+      </div>
+    </div>
+  </div>
+</section>

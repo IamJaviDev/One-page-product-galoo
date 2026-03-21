@@ -1,0 +1,49 @@
+---
+import styles from "./Testimonials.module.css";
+---
+
+<section class={styles.testimonials}>
+  <div class={styles.container}>
+    <!-- LEFT -->
+    <div class={styles.left}>
+      <h2>Amado por amantes de la naturaleza</h2>
+
+      <p>Más de 2.000 hogares ya disfrutan de su luz y diseño.</p>
+
+      <div class={styles.stars}>★★★★★</div>
+    </div>
+
+    <!-- TESTIMONIOS -->
+    <div class={styles.cards}>
+      <div class={styles.card}>
+        <p class={styles.quote}>
+          “La textura es increíble. No parece plástico, parece una pieza única,
+          casi como algo del futuro.”
+        </p>
+
+        <div class={styles.user}>
+          <div class={styles.avatar}></div>
+          <div>
+            <strong>Elena Vance</strong>
+            <span>Interiorista</span>
+          </div>
+        </div>
+      </div>
+
+      <div class={styles.card}>
+        <p class={styles.quote}>
+          “Mis plantas nunca han estado mejor. La luz realmente marca la
+          diferencia y crea un ambiente brutal.”
+        </p>
+
+        <div class={styles.user}>
+          <div class={`${styles.avatar} ${styles.alt}`}></div>
+          <div>
+            <strong>Julian Thorne</strong>
+            <span>Botánico</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

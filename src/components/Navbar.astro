@@ -1,0 +1,19 @@
+---
+import styles from "./Navbar.module.css";
+
+const whatsappLink =
+  "https://wa.me/346XXXXXXXX?text=Hi! I'm interested in your 3D planter";
+---
+
+<nav class={styles.nav}>
+  <div class={styles.logo}>Galoo</div>
+
+  <div class={styles.links}>
+    <a href="#">Inicio</a>
+    <a href="#">Diseño</a>
+    <a href="#">Galería</a>
+    <a href="#">Tienda</a>
+  </div>
+
+  <a href={whatsappLink} target="_blank" class={styles.cta}> Pre-order </a>
+</nav>

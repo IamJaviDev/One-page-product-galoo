@@ -1,0 +1,52 @@
+---
+import styles from "./Features.module.css";
+---
+
+<section class={styles.features}>
+  <div class={styles.container}>
+    <h2 class={styles.title}>Donde el diseño se encuentra con la tecnología</h2>
+    <div class={styles.grid}>
+      <!-- CARD GRANDE -->
+      <div class={`${styles.card} ${styles.large}`}>
+        <h3>Impresión 3D con biopolímeros</h3>
+        <p>
+          Cada maceta se fabrica mediante impresión 3D con materiales reciclados
+          de origen vegetal, logrando cero residuos y una textura única
+          inspirada en formas naturales.
+        </p>
+
+        <img src="/images/1000x300.jpg" alt="Impresión 3D maceta" />
+      </div>
+
+      <!-- CARD DERECHA -->
+      <div class={`${styles.card} ${styles.highlight}`}>
+        <h3>Iluminación optimizada para el crecimiento</h3>
+        <p>
+          Sistema LED integrado diseñado para favorecer la absorción de luz de
+          las plantas, sin los tonos agresivos de las luces tradicionales.
+        </p>
+
+        <div class={styles.progress}>
+          <span>85% eficiencia</span>
+          <div class={styles.bar}>
+            <div class={styles.fill}></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD ABAJO -->
+      <div class={`${styles.card} ${styles.row}`}>
+        <div class={styles.text}>
+          <h3>Base de madera natural</h3>
+          <p>
+            Base fabricada a mano con madera sostenible, integrando controles
+            táctiles y aportando un contraste cálido frente al cuerpo impreso en
+            3D.
+          </p>
+        </div>
+
+        <img src="/images/1000x400.jpg" alt="Base de madera maceta" />
+      </div>
+    </div>
+  </div>
+</section>

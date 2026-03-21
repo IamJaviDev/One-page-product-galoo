@@ -1,0 +1,137 @@
+.features {
+  background: var(--surface-container-low);
+  padding: var(--space-12) var(--space-4);
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+/* TITLE */
+
+.title {
+  text-align: center;
+  font-family: "Noto Serif", serif;
+  font-size: var(--text-h2);
+  letter-spacing: -0.02em;
+  color: var(--on-surface);
+  margin-bottom: var(--space-8);
+  position: relative;
+}
+
+/* línea editorial (no rompe tu system) */
+.title::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 4px;
+  margin: 16px auto 0;
+
+  background: var(--color-primary);
+}
+
+/* GRID */
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-4);
+}
+
+/* CARDS */
+
+.card {
+  background: var(--surface-container-lowest);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(26, 28, 26, 0.06);
+}
+
+.card h3 {
+  font-family: "Noto Serif", serif;
+  font-size: var(--text-h3);
+  margin-bottom: var(--space-2);
+  color: var(--on-surface);
+}
+
+.card p {
+  color: var(--on-surface-variant);
+  line-height: 1.6;
+}
+
+/* CARD GRANDE */
+
+.large img {
+  margin-top: var(--space-3);
+  border-radius: var(--radius-lg);
+}
+
+/* CARD HIGHLIGHT (más orgánica, menos bloque duro) */
+
+.highlight {
+  background: var(--surface-container-highest);
+}
+
+/* PROGRESS */
+
+.progress {
+  margin-top: var(--space-3);
+}
+
+.progress span {
+  font-size: 0.9rem;
+  color: var(--on-surface-variant);
+}
+
+.bar {
+  height: 8px;
+  background: var(--surface-container-highest);
+  border-radius: 999px;
+  margin-top: var(--space-1);
+}
+
+.fill {
+  width: 85%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    var(--color-primary),
+    var(--color-primary-container)
+  );
+
+  border-radius: 999px;
+}
+
+/* ROW */
+
+.row {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.row img {
+  border-radius: var(--radius-lg);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+}

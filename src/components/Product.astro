@@ -1,0 +1,103 @@
+---
+import styles from "./Product.module.css";
+import "@splidejs/splide/css";
+
+const phone = "346XXXXXXXX";
+
+const variants = [
+  {
+    name: "Pequeña",
+    price: 89,
+    desc: "Ideal para escritorios o estanterías.",
+    image: "/images/1200x1200.jpg",
+  },
+  {
+    name: "Estándar",
+    price: 149,
+    desc: "Perfecta para plantas de interior.",
+    image: "/images/1200x1200.jpg",
+    popular: true,
+  },
+  {
+    name: "Grande",
+    price: 229,
+    desc: "Para plantas grandes y espacios amplios.",
+    image: "/images/1200x1200.jpg",
+  },
+];
+---
+
+<section class={styles.product}>
+  <div class={styles.container}>
+    <h2>Elige tu maceta</h2>
+
+    <p class={styles.subtitle}>
+      Fabricación bajo demanda. Cada pieza se imprime y se termina a mano.
+    </p>
+
+    <!-- SPLIDE -->
+    <div id="product-slider" class="splide">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {
+            variants.map((item) => {
+              const message = `Hola! Me interesa la maceta ${item.name}`;
+              const link = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+
+              return (
+                <li class="splide__slide">
+                  <div
+                    class={`${styles.card} ${item.popular ? styles.popular : ""}`}
+                  >
+                    <div class={styles.inner}>
+                      {item.popular && (
+                        <span class={styles.badge}>Más popular</span>
+                      )}
+
+                      <div class={styles.imageWrapper}>
+                        <img src={item.image} alt={item.name} />
+                      </div>
+
+                      <h3>{item.name}</h3>
+                      <p>{item.desc}</p>
+
+                      <div class={styles.bottom}>
+                        <span class={styles.price}>{item.price}€</span>
+
+                        <a href={link} target="_blank" class={styles.btn}>
+                          Pedir por WhatsApp
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import Splide from "@splidejs/splide";
+
+  new Splide("#product-slider", {
+    type: "loop",
+    perPage: 3,
+    gap: "24px",
+    autoplay: true,
+    pauseOnHover: true,
+    arrows: false,
+    pagination: true,
+    breakpoints: {
+      1024: {
+        perPage: 2,
+      },
+      768: {
+        perPage: 1,
+      },
+    },
+  }).mount();
+</script>

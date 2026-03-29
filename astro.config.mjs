@@ -1,7 +1,10 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
+import cloudflare from '@astrojs/cloudflare';
+
 // https://astro.build/config
 export default defineConfig({
-    site: 'https://galoo3d.com',
+  site: 'https://galoo3d.com',
+  adapter: cloudflare(),
 });

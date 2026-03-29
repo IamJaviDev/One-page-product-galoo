@@ -15,7 +15,7 @@ const variants = [
     name: "Estándar",
     price: 149,
     desc: "Perfecta para plantas de interior.",
-    image: "/images/1200x1200.jpg",
+    image: "/images/maceta-verde-exterior.jpg",
     popular: true,
   },
   {
@@ -80,6 +80,27 @@ const variants = [
   </div>
 </section>
 
+<style is:global>
+  /* Splide overrides — deben ser globales */
+  #product-slider .splide__slide {
+    display: flex;
+  }
+
+  #product-slider .splide__list {
+    align-items: stretch;
+  }
+
+  @media (max-width: 768px) {
+    #product-slider .splide__slide {
+      padding: 0 4px;
+    }
+
+    #product-slider .splide__pagination {
+      bottom: -2rem;
+    }
+  }
+</style>
+
 <script>
   import Splide from "@splidejs/splide";
 
@@ -95,8 +116,9 @@ const variants = [
       1024: {
         perPage: 2,
       },
-      768: {
+      640: {
         perPage: 1,
+        gap: "12px",
       },
     },
   }).mount();

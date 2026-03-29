@@ -3,6 +3,12 @@
   padding: 80px 24px;
 }
 
+@media (max-width: 768px) {
+  .product {
+    padding: 48px 16px;
+  }
+}
+
 .container {
   max-width: var(--container);
   margin: 0 auto;
@@ -20,6 +26,12 @@ h2 {
   margin-bottom: 50px;
 }
 
+@media (max-width: 768px) {
+  .subtitle {
+    margin-bottom: 28px;
+  }
+}
+
 /* CARD */
 
 .card {
@@ -30,7 +42,7 @@ h2 {
   overflow: hidden; /* 👈 ahora sí seguro */
 }
 
-/* 🔥 INNER (fix hover con splide) */
+/*INNER (fix hover con splide) */
 
 .inner {
   transition: transform 0.3s ease;
@@ -40,15 +52,7 @@ h2 {
   transform: translateY(-5px);
 }
 
-/* SPLIDE */
-
-.splide__slide {
-  display: flex;
-}
-
-.splide__list {
-  align-items: stretch;
-}
+/* SPLIDE — overrides moved to global <style> in Product.astro */
 
 /* POPULAR */
 
@@ -126,10 +130,10 @@ h2 {
   box-shadow: 0 8px 18px rgba(82, 121, 111, 0.25);
 }
 
-/* MOBILE */
+/* CARD MOBILE */
 
 @media (max-width: 768px) {
-  .splide__slide {
-    padding: 0 10px;
+  .card {
+    padding: 28px 16px 20px;
   }
 }

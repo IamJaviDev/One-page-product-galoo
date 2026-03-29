@@ -76,7 +76,7 @@
 /* CARD HIGHLIGHT (más orgánica, menos bloque duro) */
 
 .highlight {
-  background: var(--surface-container-highest);
+  background: rgba(210, 200, 185, 0.25);
 }
 
 /* PROGRESS */
@@ -124,14 +124,39 @@
   border-radius: var(--radius-lg);
 }
 
+/* IMAGE */
+
+.large img,
+.row img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
 /* MOBILE */
 
 @media (max-width: 768px) {
+  .features {
+    padding: 48px 16px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    margin-bottom: 32px;
+  }
+
   .grid {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .row {
+    grid-column: 1;
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .row img {
+    order: -1;
   }
 }

@@ -6,14 +6,60 @@ const whatsappLink =
 ---
 
 <nav class={styles.nav}>
-  <div class={styles.logo}>Galoo</div>
+  <a href="/" class={styles.logo}>
+    <img src="/images/logo-galoo.png" alt="Galoo" class={styles.logoimg} />
+  </a>
 
-  <div class={styles.links}>
-    <a href="#">Inicio</a>
+  <div class={styles.desktopLinks}>
+    <a href="/">Inicio</a>
     <a href="#">Diseño</a>
     <a href="#">Galería</a>
     <a href="#">Tienda</a>
   </div>
 
-  <a href={whatsappLink} target="_blank" class={styles.cta}> Pre-order </a>
+  <div class={styles.navRight}>
+    <button class={styles.burger} id="burger" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <a href={whatsappLink} target="_blank" class={styles.cta}>Pre-order</a>
+  </div>
 </nav>
+
+<!-- Menú móvil FUERA del nav -->
+<div class={styles.mobileMenu} id="mobileMenu">
+  <button class={styles.closeBtn} id="closeMenu" aria-label="Cerrar menú"
+    >✕</button
+  >
+  <a href="/">Inicio</a>
+  <a href="#">Diseño</a>
+  <a href="#">Galería</a>
+  <a href="#">Tienda</a>
+  <a href={whatsappLink} target="_blank" class={styles.ctaMobile}>Pre-order</a>
+</div>
+
+<script>
+  const burger = document.getElementById("burger");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const closeBtn = document.getElementById("closeMenu");
+
+  function openMenu() {
+    mobileMenu!.style.opacity = "1";
+    mobileMenu!.style.pointerEvents = "all";
+    mobileMenu!.style.transform = "translateY(0)";
+  }
+
+  function closeMenu() {
+    mobileMenu!.style.opacity = "0";
+    mobileMenu!.style.pointerEvents = "none";
+    mobileMenu!.style.transform = "translateY(-8px)";
+  }
+
+  burger?.addEventListener("click", openMenu);
+  closeBtn?.addEventListener("click", closeMenu);
+
+  mobileMenu?.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMenu);
+  });
+</script>
